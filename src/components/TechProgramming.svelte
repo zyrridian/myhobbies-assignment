@@ -7,10 +7,11 @@
   
   // Added 'desc' field to match HTML usage
   const projects = [
-    { id: 'game', name: 'Game Dev', desc: 'Unity RPG', icon: '►', status: 'active', progress: 75 },
-    { id: 'mobile', name: 'Mobile App', desc: 'Flutter Utility', icon: '■', status: 'planning', progress: 30 },
-    { id: 'web', name: 'Web App', desc: 'Svelte Dashboard', icon: '●', status: 'active', progress: 90 },
-    { id: 'tools', name: 'Dev Tools', desc: 'CLI Scripts', icon: '▣', status: 'complete', progress: 100 }
+    { id: 'harvest', name: 'Harvest App', desc: 'Flutter + Riverpod', icon: '►', status: 'active', progress: 40 },
+    { id: 'harvest-api', name: 'Harvest API', desc: 'SpringBoot Java', icon: '■', status: 'planning', progress: 10 },
+    { id: 'game', name: 'Game Dev', desc: 'Love2D', icon: '▲', status: 'planning', progress: 5 },
+    { id: 'domma', name: 'Domma Website', desc: 'Nuxt3 + FastAPI ML', icon: '●', status: 'complete', progress: 100 },
+    { id: 'mentalys', name: 'Mentalys App', desc: 'Kotlin', icon: '♦', status: 'complete', progress: 100 }
   ];
   
   const commands = {
@@ -37,11 +38,12 @@
     skills: () => {
       return [
         { type: 'output', text: 'Tech Skills:' },
-        { type: 'output', text: '  JavaScript/TypeScript ████████▒▒ 80%' },
-        { type: 'output', text: '  Python                ███████▒▒▒ 70%' },
-        { type: 'output', text: '  Game Development      ██████▒▒▒▒ 60%' },
-        { type: 'output', text: '  Frontend (React/Vue)  ████████▒▒ 80%' },
-        { type: 'output', text: '  Backend (Node/API)    ███████▒▒▒ 75%' }
+        { type: 'output', text: '  Kotlin                █████████▒ 90%' },
+        { type: 'output', text: '  Flutter               █████████▒ 90%' },
+        { type: 'output', text: '  Backend (Node.js API) ████████▒▒ 85%' },
+        { type: 'output', text: '  Java                  ████████▒▒ 80%' },
+        { type: 'output', text: '  Game Development      ███████▒▒▒ 75%' },
+        { type: 'output', text: '  Nuxt 3/Vue            ██████▒▒▒▒ 60%' }
       ];
     },
     code: () => {
